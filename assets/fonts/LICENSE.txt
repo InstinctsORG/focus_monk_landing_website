@@ -1,0 +1,7 @@
+Quicksand font (the .ttf files in this folder)
+
+Copyright 2019 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily.git),
+with Reserved Font Name "Quicksand".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The licence, with a FAQ, is at: https://scripts.sil.org/OFL
